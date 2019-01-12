@@ -1,0 +1,29 @@
+package lecture20190105;
+
+public class Leacture02 {
+
+ // 변수선언 연습
+
+ public static void main(String[] args) {
+
+  // TODO Auto-generated method stub
+
+  //정수를 담는 변수, count를 선언하고 여기에 10을 저장합니다.
+
+  int count = 10;
+
+  
+
+  //실수를 저장하는 변수, average를 선언하고 여기에 11.1을 저장합니다.
+
+  double average = 11.1
+
+    
+
+    System.out.println(count + "\n");
+
+    System.out.print(average);
+
+ }
+
+}
