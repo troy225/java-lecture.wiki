@@ -1,0 +1,17 @@
+~~~
+package Lecture20190126;
+
+public class Test09 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int i;
+		int j;
+		for(i=0;i<6;i++)
+		{
+			
+		}
+	}
+
+}
+~~~
