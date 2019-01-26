@@ -1,4 +1,4 @@
-~~~
+~~
 package Lecture20190126;
 
 public class Test06 {
@@ -16,4 +16,4 @@ public class Test06 {
 
 }
 }
-~~~
+~~
