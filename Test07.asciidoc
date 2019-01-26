@@ -1,0 +1,20 @@
+package Lecture20190126;
+
+~~~
+public class Test07 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int i;
+		for(i=1;i<101;i++)
+		{
+			if(i % 2 == 1)
+			{
+				System.out.print(i+ " ");
+			}
+		}
+
+	}
+	}
+
+~~~
